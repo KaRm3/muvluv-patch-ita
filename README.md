@@ -7,6 +7,7 @@ Questa é una traduzione completa di *Muv-Luv Extra + Unlimited Director's cut*.
 
 ## Installazione
 Estrarre il contenuto della zip e copiarlo nella cartella di gioco, accettando la sostituzione.
+Link : https://github.com/KaRm3/muvluv-patch-ita/releases
 
 ## Metodologia
 Questa traduzione é stata assistita da modelli linguistici ad altissimo ragionamento. É stata fatta una revisione manuale estensiva e minuziosa.
