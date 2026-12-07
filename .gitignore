@@ -1,0 +1,16 @@
+# Dati originali del gioco e file generati localmente
+/raw/
+/extracted/
+/work/
+/.runtime/
+/reports/
+/translated/muvluv16.rio.drcruo1
+
+# Cache e file temporanei
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+*.log
+*.tmp

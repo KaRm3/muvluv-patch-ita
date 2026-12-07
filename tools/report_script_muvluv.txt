@@ -1,0 +1,119 @@
+========================================================================
+ANALISI VISUAL NOVEL: C:\gamesfiles\Visual Novels\Muv-Luv
+Cartelle trovate: 18 | File totali: 243
+========================================================================
+
+[1] ESTENSIONI PIU FREQUENTI
+  .cab         : 154 file
+  .jpg         : 30 file
+  .dll         : 13 file
+  .exe         : 9 file
+  .txt         : 4 file
+  .vdf         : 4 file
+  .ini         : 4 file
+  .bin         : 4 file
+  (nessuna)    : 2 file
+  .bak         : 2 file
+  .dat         : 2 file
+  .wav         : 2 file
+  .cmd         : 2 file
+  .py          : 1 file
+  .ico         : 1 file
+
+[2] FILE DI SCRIPT PROBABILI (TESTO / DIALOGHI DIRETTI)
+  [Score 100] SmartSteamEmu\Plugins\SSEOverlay\Language.ini (61.6 KB)
+              Motivi: estensione script (.ini); nome/percorso contiene: lang; testo leggibile (utf-16le, 100%); 437+ stringhe UTF-16LE nel campione
+  [Score  90] SmartSteamEmu.ini (14.2 KB)
+              Motivi: estensione script (.ini); testo leggibile (utf-8, 100%); 167+ frasi ASCII/inglesi nel campione
+  [Score  70] _CommonRedist\DirectX\Jun2010\dxupdate.cab (94.9 KB)
+              Motivi: nome/percorso contiene: update; virgolette dialogo JP (UTF8:0, SJIS:4); 25+ frasi ASCII/inglesi nel campione
+  [Score  70] analyze_scripts.py (10.1 KB)
+              Motivi: nome/percorso contiene: script; testo leggibile (utf-8, 100%); 94+ frasi ASCII/inglesi nel campione
+  [Score  70] Plugins\riooor COPYING (1.4 KB)
+              Motivi: nome/percorso contiene: rio; testo leggibile (utf-8, 100%); 25+ frasi ASCII/inglesi nel campione
+  [Score  65] ACS_Acknowledgement.txt (710.0 B)
+              Motivi: estensione script (.txt); testo leggibile (utf-8, 100%)
+  [Score  65] SmartSteamEmu\Plugins\SSEFirewall.ini (90.0 B)
+              Motivi: estensione script (.ini); testo leggibile (utf-8, 100%)
+  [Score  65] SmartSteamEmu\Common\Readme.txt (86.0 B)
+              Motivi: estensione script (.txt); testo leggibile (utf-8, 100%)
+  [Score  65] SmartSteamEmu\Plugins\SSEOverlay.ini (61.0 B)
+              Motivi: estensione script (.ini); testo leggibile (utf-8, 100%)
+  [Score  65] steam_appid.txt (6.0 B)
+              Motivi: estensione script (.txt); testo leggibile (utf-8, 100%)
+  [Score  60] _CommonRedist\DirectX\Jun2010\Apr2006_MDX1_x86.cab (895.0 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:19); 19+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Jun2010_XAudio_x86.cab (271.5 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:18); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Jun2010_XAudio_x64.cab (270.8 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:19); 26+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Feb2010_XAudio_x86.cab (270.7 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:18); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Feb2010_XAudio_x64.cab (270.5 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:14); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Mar2009_XAudio_x64.cab (268.6 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:6); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Nov2008_XAudio_x64.cab (267.5 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:17); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Aug2009_XAudio_x64.cab (266.9 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:18); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Mar2009_XAudio_x86.cab (266.6 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:14); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Aug2009_XAudio_x86.cab (266.3 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:19); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Nov2008_XAudio_x86.cab (266.2 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:15); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Aug2008_XAudio_x64.cab (265.1 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:6); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Aug2008_XAudio_x86.cab (264.7 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:18); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\JUN2008_XAudio_x64.cab (263.3 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:17); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\JUN2008_XAudio_x86.cab (262.7 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:15); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Mar2008_XAudio_x64.cab (245.3 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:9); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Jun2010_d3dx10_43_x64.cab (230.4 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:13); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Aug2009_d3dx10_42_x64.cab (227.2 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:13); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Mar2008_XAudio_x86.cab (220.9 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:12); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\DEC2006_d3dx10_00_x64.cab (207.8 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:12); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\AUG2007_XACT_x64.cab (193.5 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:8); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Jun2010_d3dx10_43_x86.cab (192.7 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:12); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\JUN2007_XACT_x64.cab (192.5 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:16); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\NOV2007_XACT_x64.cab (192.2 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:14); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\APR2007_XACT_x64.cab (191.2 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:6); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\FEB2007_XACT_x64.cab (190.1 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:5); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\DEC2006_XACT_x64.cab (188.0 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:10); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\Aug2009_d3dx10_42_x86.cab (187.6 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:18); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\DEC2006_d3dx10_00_x86.cab (187.2 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:14); 25+ frasi ASCII/inglesi nel campione
+  [Score  60] _CommonRedist\DirectX\Jun2010\AUG2006_XACT_x64.cab (178.6 KB)
+              Motivi: virgolette dialogo JP (UTF8:0, SJIS:11); 25+ frasi ASCII/inglesi nel campione
+
+[3] ARCHIVI / CONTAINER CHE POTREBBERO CONTENERE LO SCRIPT
+  [Score  80] muvluv16.rio (2.0 GB)
+              Motivi: estensione archivio VN (.rio); nome/percorso contiene: rio; virgolette dialogo JP (UTF8:0, SJIS:27); alta entropia (7.72: compresso/cifrato)
+  [Score  70] SmartSteamEmu\Common\218620\item_schema.bin (1.4 MB)
+              Motivi: estensione archivio VN (.bin); 8441+ frasi ASCII/inglesi nel campione; entropia moderata (5.36: possibile testo non compresso)
+  [Score  70] unins000.dat (28.4 KB)
+              Motivi: estensione archivio VN (.dat); 45+ frasi ASCII/inglesi nel campione; entropia moderata (5.37: possibile testo non compresso)
+  [Score  70] unins001.dat (4.2 KB)
+              Motivi: estensione archivio VN (.dat); 25+ stringhe UTF-16LE nel campione; entropia moderata (3.81: possibile testo non compresso)
+  [Score  45] SmartSteamEmu\Common\730\items.bin (3.2 KB)
+              Motivi: estensione archivio VN (.bin); entropia moderata (3.84: possibile testo non compresso)
+  [Score  45] SmartSteamEmu\Common\620\items.bin (444.0 B)
+              Motivi: estensione archivio VN (.bin); entropia moderata (3.08: possibile testo non compresso)
+  [Score  45] SmartSteamEmu\Common\218620\inventory.bin (76.0 B)
+              Motivi: estensione archivio VN (.bin); entropia moderata (1.74: possibile testo non compresso)

@@ -1,0 +1,836 @@
+{
+  "chapter_mfc_count": 671,
+  "ui_blocks": [
+    {
+      "wrap_idx": 2,
+      "wrap_off": 5306159,
+      "enc_off": 5306169,
+      "enc_len": 1186,
+      "low3": 4,
+      "plain_size": 1110,
+      "strings": [
+        {
+          "off": 501,
+          "end": 527,
+          "len_chars": 11,
+          "text": "\\Aバックログを閉じる",
+          "it": "\\AChiudi"
+        },
+        {
+          "off": 718,
+          "end": 744,
+          "len_chars": 11,
+          "text": "\\Aバックログを閉じる",
+          "it": "\\AChiudi"
+        },
+        {
+          "off": 876,
+          "end": 902,
+          "len_chars": 11,
+          "text": "\\Aバックログを閉じる",
+          "it": "\\AChiudi"
+        }
+      ]
+    },
+    {
+      "wrap_idx": 15,
+      "wrap_off": 5313505,
+      "enc_off": 5313515,
+      "enc_len": 19039,
+      "low3": 4,
+      "plain_size": 17913,
+      "strings": [
+        {
+          "off": 15080,
+          "end": 15274,
+          "len_chars": 95,
+          "text": "このページの設定をデフォルトに戻します。\r\nよろしいですか？\\|All settings on this page will be reverted to default. Proceed?",
+          "it": "このページの設定をデフォルトに戻します。\r\nよろしいですか？\\|Ripristinare le impostazioni predefinite della pagina?"
+        },
+        {
+          "off": 15486,
+          "end": 15680,
+          "len_chars": 95,
+          "text": "このページの設定をデフォルトに戻します。\r\nよろしいですか？\\|All settings on this page will be reverted to default. Proceed?",
+          "it": "このページの設定をデフォルトに戻します。\r\nよろしいですか？\\|Ripristinare le impostazioni predefinite della pagina?"
+        },
+        {
+          "off": 16562,
+          "end": 16756,
+          "len_chars": 95,
+          "text": "このページの設定をデフォルトに戻します。\r\nよろしいですか？\\|All settings on this page will be reverted to default. Proceed?",
+          "it": "このページの設定をデフォルトに戻します。\r\nよろしいですか？\\|Ripristinare le impostazioni predefinite della pagina?"
+        },
+        {
+          "off": 17303,
+          "end": 17497,
+          "len_chars": 95,
+          "text": "このページの設定をデフォルトに戻します。\r\nよろしいですか？\\|All settings on this page will be reverted to default. Proceed?",
+          "it": "このページの設定をデフォルトに戻します。\r\nよろしいですか？\\|Ripristinare le impostazioni predefinite della pagina?"
+        }
+      ]
+    },
+    {
+      "wrap_idx": 28,
+      "wrap_off": 5340843,
+      "enc_off": 5340853,
+      "enc_len": 438,
+      "low3": 4,
+      "plain_size": 406,
+      "strings": [
+        {
+          "off": 189,
+          "end": 197,
+          "len_chars": 2,
+          "text": "-1"
+        }
+      ]
+    },
+    {
+      "wrap_idx": 29,
+      "wrap_off": 5341295,
+      "enc_off": 5341305,
+      "enc_len": 7380,
+      "low3": 4,
+      "plain_size": 6940,
+      "strings": [
+        {
+          "off": 2020,
+          "end": 2028,
+          "len_chars": 2,
+          "text": "はい",
+          "it": "Sì"
+        },
+        {
+          "off": 2147,
+          "end": 2155,
+          "len_chars": 2,
+          "text": "はい",
+          "it": "Sì"
+        },
+        {
+          "off": 2274,
+          "end": 2282,
+          "len_chars": 2,
+          "text": "はい",
+          "it": "Sì"
+        },
+        {
+          "off": 2389,
+          "end": 2399,
+          "len_chars": 3,
+          "text": "Yes",
+          "it": "Sì"
+        },
+        {
+          "off": 2515,
+          "end": 2525,
+          "len_chars": 3,
+          "text": "いいえ",
+          "it": "No"
+        },
+        {
+          "off": 2631,
+          "end": 2641,
+          "len_chars": 3,
+          "text": "いいえ",
+          "it": "No"
+        },
+        {
+          "off": 2747,
+          "end": 2757,
+          "len_chars": 3,
+          "text": "いいえ",
+          "it": "No"
+        },
+        {
+          "off": 2838,
+          "end": 2846,
+          "len_chars": 2,
+          "text": "No",
+          "it": "No"
+        },
+        {
+          "off": 3147,
+          "end": 3155,
+          "len_chars": 2,
+          "text": "はい",
+          "it": "Sì"
+        },
+        {
+          "off": 3261,
+          "end": 3269,
+          "len_chars": 2,
+          "text": "はい",
+          "it": "Sì"
+        },
+        {
+          "off": 3375,
+          "end": 3383,
+          "len_chars": 2,
+          "text": "はい",
+          "it": "Sì"
+        },
+        {
+          "off": 3464,
+          "end": 3472,
+          "len_chars": 2,
+          "text": "OK",
+          "it": "OK"
+        },
+        {
+          "off": 4827,
+          "end": 4841,
+          "len_chars": 5,
+          "text": "上書きする",
+          "it": "Sovr."
+        },
+        {
+          "off": 4947,
+          "end": 4961,
+          "len_chars": 5,
+          "text": "上書きする",
+          "it": "Sovr."
+        },
+        {
+          "off": 5067,
+          "end": 5081,
+          "len_chars": 5,
+          "text": "上書きする",
+          "it": "Sovr."
+        },
+        {
+          "off": 5245,
+          "end": 5259,
+          "len_chars": 5,
+          "text": "キャンセル",
+          "it": "Annu."
+        },
+        {
+          "off": 5365,
+          "end": 5379,
+          "len_chars": 5,
+          "text": "キャンセル",
+          "it": "Annu."
+        },
+        {
+          "off": 5485,
+          "end": 5499,
+          "len_chars": 5,
+          "text": "キャンセル",
+          "it": "Annu."
+        },
+        {
+          "off": 5795,
+          "end": 5807,
+          "len_chars": 4,
+          "text": "削除する",
+          "it": "Elim"
+        },
+        {
+          "off": 5913,
+          "end": 5925,
+          "len_chars": 4,
+          "text": "削除する",
+          "it": "Elim"
+        },
+        {
+          "off": 6031,
+          "end": 6043,
+          "len_chars": 4,
+          "text": "削除する",
+          "it": "Elim"
+        },
+        {
+          "off": 6207,
+          "end": 6221,
+          "len_chars": 5,
+          "text": "キャンセル",
+          "it": "Annu."
+        },
+        {
+          "off": 6327,
+          "end": 6341,
+          "len_chars": 5,
+          "text": "キャンセル",
+          "it": "Annu."
+        },
+        {
+          "off": 6447,
+          "end": 6461,
+          "len_chars": 5,
+          "text": "キャンセル",
+          "it": "Annu."
+        }
+      ]
+    },
+    {
+      "wrap_idx": 56,
+      "wrap_off": 5828149,
+      "enc_off": 5828159,
+      "enc_len": 53573,
+      "low3": 4,
+      "plain_size": 50415,
+      "strings": [
+        {
+          "off": 48705,
+          "end": 48913,
+          "len_chars": 102,
+          "text": "セーブしていない現在プレイ中のデータは失われます。\r\nゲームを中断しチャプターモードへ移動しますか？\\|All unsaved data will be lost. Go to Chapter Menu?",
+          "it": "セーブしていない現在プレイ中のデータは失われます。\r\nゲームを中断しチャプターモードへ移動しますか？\\|Dati non salvati persi. Menu capitoli?"
+        },
+        {
+          "off": 49878,
+          "end": 50078,
+          "len_chars": 98,
+          "text": "セーブしていない現在プレイ中のデータは失われます。\r\nタイトルメニューへ戻りますか？\\|All unsaved data will be lost. Return to title screen?",
+          "it": "セーブしていない現在プレイ中のデータは失われます。\r\nタイトルメニューへ戻りますか？\\|Dati non salvati persi. Tornare al titolo?"
+        }
+      ]
+    },
+    {
+      "wrap_idx": 57,
+      "wrap_off": 5881737,
+      "enc_off": 5881747,
+      "enc_len": 787,
+      "low3": 4,
+      "plain_size": 735,
+      "strings": [
+        {
+          "off": 164,
+          "end": 204,
+          "len_chars": 18,
+          "text": "クイックセーブ\\|Quicksave",
+          "it": "クイックセーブ\\|Rapido"
+        },
+        {
+          "off": 287,
+          "end": 343,
+          "len_chars": 26,
+          "text": "自動クイックセーブ 選択肢\\|Auto Choice",
+          "it": "自動クイックセーブ 選択肢\\|Scelta auto"
+        },
+        {
+          "off": 401,
+          "end": 467,
+          "len_chars": 31,
+          "text": "自動クイックセーブ 章\\|Auto Chapter Start",
+          "it": "自動クイックセーブ 章\\|Avvio cap. auto"
+        },
+        {
+          "off": 525,
+          "end": 587,
+          "len_chars": 29,
+          "text": "自動クイックセーブ ロード前\\|Auto Pre-Load",
+          "it": "自動クイックセーブ ロード前\\|Precarica"
+        }
+      ]
+    },
+    {
+      "wrap_idx": 65,
+      "wrap_off": 5895529,
+      "enc_off": 5895539,
+      "enc_len": 16447,
+      "low3": 4,
+      "plain_size": 15473,
+      "strings": [
+        {
+          "off": 1972,
+          "end": 1998,
+          "len_chars": 11,
+          "text": "タイトルメニューへ戻る",
+          "it": "Menu titolo"
+        }
+      ]
+    },
+    {
+      "wrap_idx": 67,
+      "wrap_off": 5912395,
+      "enc_off": 5912405,
+      "enc_len": 224062,
+      "low3": 4,
+      "plain_size": 210876,
+      "strings": [
+        {
+          "off": 1207,
+          "end": 1225,
+          "len_chars": 7,
+          "text": "NO DATA",
+          "it": "VUOTO"
+        },
+        {
+          "off": 96711,
+          "end": 96743,
+          "len_chars": 14,
+          "text": "No.$NO\\|No.$NO",
+          "it": "No.$NO\\|N.$NO"
+        },
+        {
+          "off": 97776,
+          "end": 97812,
+          "len_chars": 16,
+          "text": "セーブ日時\\|Save date",
+          "it": "セーブ日時\\|Data sal."
+        },
+        {
+          "off": 98125,
+          "end": 98167,
+          "len_chars": 19,
+          "text": "%Y年%m月%d日\\|%Y/%m/%d",
+          "it": "%Y年%m月%d日\\|%Y/%m/%d"
+        },
+        {
+          "off": 98674,
+          "end": 98716,
+          "len_chars": 19,
+          "text": "%H時%M分%S秒\\|%H:%M:%S",
+          "it": "%H時%M分%S秒\\|%H:%M:%S"
+        },
+        {
+          "off": 99679,
+          "end": 99699,
+          "len_chars": 8,
+          "text": "$TR\\|$TR",
+          "it": "$TR\\|$TR"
+        },
+        {
+          "off": 101361,
+          "end": 101393,
+          "len_chars": 14,
+          "text": "No.$NO\\|No.$NO",
+          "it": "No.$NO\\|N.$NO"
+        },
+        {
+          "off": 102426,
+          "end": 102462,
+          "len_chars": 16,
+          "text": "セーブ日時\\|Save date",
+          "it": "セーブ日時\\|Data sal."
+        },
+        {
+          "off": 102775,
+          "end": 102817,
+          "len_chars": 19,
+          "text": "%Y年%m月%d日\\|%Y/%m/%d",
+          "it": "%Y年%m月%d日\\|%Y/%m/%d"
+        },
+        {
+          "off": 103324,
+          "end": 103366,
+          "len_chars": 19,
+          "text": "%H時%M分%S秒\\|%H:%M:%S",
+          "it": "%H時%M分%S秒\\|%H:%M:%S"
+        },
+        {
+          "off": 104329,
+          "end": 104349,
+          "len_chars": 8,
+          "text": "$TR\\|$TR",
+          "it": "$TR\\|$TR"
+        },
+        {
+          "off": 106011,
+          "end": 106043,
+          "len_chars": 14,
+          "text": "No.$NO\\|No.$NO",
+          "it": "No.$NO\\|N.$NO"
+        },
+        {
+          "off": 107076,
+          "end": 107112,
+          "len_chars": 16,
+          "text": "セーブ日時\\|Save date",
+          "it": "セーブ日時\\|Data sal."
+        },
+        {
+          "off": 107425,
+          "end": 107467,
+          "len_chars": 19,
+          "text": "%Y年%m月%d日\\|%Y/%m/%d",
+          "it": "%Y年%m月%d日\\|%Y/%m/%d"
+        },
+        {
+          "off": 107974,
+          "end": 108016,
+          "len_chars": 19,
+          "text": "%H時%M分%S秒\\|%H:%M:%S",
+          "it": "%H時%M分%S秒\\|%H:%M:%S"
+        },
+        {
+          "off": 108979,
+          "end": 108999,
+          "len_chars": 8,
+          "text": "$TR\\|$TR",
+          "it": "$TR\\|$TR"
+        },
+        {
+          "off": 110661,
+          "end": 110693,
+          "len_chars": 14,
+          "text": "No.$NO\\|No.$NO",
+          "it": "No.$NO\\|N.$NO"
+        },
+        {
+          "off": 111726,
+          "end": 111762,
+          "len_chars": 16,
+          "text": "セーブ日時\\|Save date",
+          "it": "セーブ日時\\|Data sal."
+        },
+        {
+          "off": 112075,
+          "end": 112117,
+          "len_chars": 19,
+          "text": "%Y年%m月%d日\\|%Y/%m/%d",
+          "it": "%Y年%m月%d日\\|%Y/%m/%d"
+        },
+        {
+          "off": 112624,
+          "end": 112666,
+          "len_chars": 19,
+          "text": "%H時%M分%S秒\\|%H:%M:%S",
+          "it": "%H時%M分%S秒\\|%H:%M:%S"
+        },
+        {
+          "off": 113629,
+          "end": 113649,
+          "len_chars": 8,
+          "text": "$TR\\|$TR",
+          "it": "$TR\\|$TR"
+        },
+        {
+          "off": 115311,
+          "end": 115343,
+          "len_chars": 14,
+          "text": "No.$NO\\|No.$NO",
+          "it": "No.$NO\\|N.$NO"
+        },
+        {
+          "off": 116376,
+          "end": 116412,
+          "len_chars": 16,
+          "text": "セーブ日時\\|Save date",
+          "it": "セーブ日時\\|Data sal."
+        },
+        {
+          "off": 116725,
+          "end": 116767,
+          "len_chars": 19,
+          "text": "%Y年%m月%d日\\|%Y/%m/%d",
+          "it": "%Y年%m月%d日\\|%Y/%m/%d"
+        },
+        {
+          "off": 117274,
+          "end": 117316,
+          "len_chars": 19,
+          "text": "%H時%M分%S秒\\|%H:%M:%S",
+          "it": "%H時%M分%S秒\\|%H:%M:%S"
+        },
+        {
+          "off": 118279,
+          "end": 118299,
+          "len_chars": 8,
+          "text": "$TR\\|$TR",
+          "it": "$TR\\|$TR"
+        },
+        {
+          "off": 119961,
+          "end": 119993,
+          "len_chars": 14,
+          "text": "No.$NO\\|No.$NO",
+          "it": "No.$NO\\|N.$NO"
+        },
+        {
+          "off": 121026,
+          "end": 121062,
+          "len_chars": 16,
+          "text": "セーブ日時\\|Save date",
+          "it": "セーブ日時\\|Data sal."
+        },
+        {
+          "off": 121375,
+          "end": 121417,
+          "len_chars": 19,
+          "text": "%Y年%m月%d日\\|%Y/%m/%d",
+          "it": "%Y年%m月%d日\\|%Y/%m/%d"
+        },
+        {
+          "off": 121924,
+          "end": 121966,
+          "len_chars": 19,
+          "text": "%H時%M分%S秒\\|%H:%M:%S",
+          "it": "%H時%M分%S秒\\|%H:%M:%S"
+        },
+        {
+          "off": 122929,
+          "end": 122949,
+          "len_chars": 8,
+          "text": "$TR\\|$TR",
+          "it": "$TR\\|$TR"
+        },
+        {
+          "off": 175047,
+          "end": 175383,
+          "len_chars": 166,
+          "text": "破損したセーブデータが存在します。\r\n削除するとこのセーブデータは消滅します。\r\nこの破損したセーブデータを削除しますか？\\|A corrupt save file was discovered. This file will be lost once erased. Would you like to erase it now?",
+          "it": "破損したセーブデータが存在します。\r\n削除するとこのセーブデータは消滅します。\r\nこの破損したセーブデータを削除しますか？\\|File di salvataggio danneggiato. Eliminandolo, andrà perso. Vuoi cancellarlo?"
+        },
+        {
+          "off": 175439,
+          "end": 175735,
+          "len_chars": 146,
+          "text": "セーブデータが存在します。\r\n削除するとこのセーブデータは消滅します。\r\nこのセーブデータを削除しますか？\\|A save file already exists. This file will be lost once erased. Would you like to erase it?",
+          "it": "セーブデータが存在します。\r\n削除するとこのセーブデータは消滅します。\r\nこのセーブデータを削除しますか？\\|Esiste già un salvataggio. Se lo elimini, andrà perso. Vuoi cancellarlo?"
+        },
+        {
+          "off": 175841,
+          "end": 175985,
+          "len_chars": 70,
+          "text": "削除しています。\r\n本体の電源を切らないで下さい。\\|Deleting file... Do not turn off the power.",
+          "it": "削除しています。\r\n本体の電源を切らないで下さい。\\|Eliminazione in corso... Non spegnere."
+        },
+        {
+          "off": 176102,
+          "end": 176246,
+          "len_chars": 70,
+          "text": "削除しています。\r\n本体の電源を切らないで下さい。\\|Deleting file... Do not turn off the power.",
+          "it": "削除しています。\r\n本体の電源を切らないで下さい。\\|Eliminazione in corso... Non spegnere."
+        },
+        {
+          "off": 176302,
+          "end": 176446,
+          "len_chars": 70,
+          "text": "セーブデータの削除に失敗しました。\r\nもう一度削除しますか？\\|Failed to delete play data. Try again?",
+          "it": "セーブデータの削除に失敗しました。\r\nもう一度削除しますか？\\|Cancellazione fallita. Riprova?"
+        },
+        {
+          "off": 177827,
+          "end": 178215,
+          "len_chars": 192,
+          "text": "破損したセーブデータが存在します。\r\n上書きするとこのセーブデータは消滅します。\r\nこの破損したセーブデータに上書きしますか？\\|A corrupt save file was discovered. The previous save data will disappear once overwritten. Would you like to overwrite it now?",
+          "it": "破損したセーブデータが存在します。\r\n上書きするとこのセーブデータは消滅します。\r\nこの破損したセーブデータに上書きしますか？\\|Salvataggio danneggiato. Sovrascriverlo cancellerà i dati precedenti. Continuare?"
+        },
+        {
+          "off": 178271,
+          "end": 178623,
+          "len_chars": 174,
+          "text": "既にセーブデータが存在します。\r\n上書きするとこのセーブデータは消滅します。\r\nこのセーブデータに上書きしますか？\\|A save file already exists. The previous save data will be lost if overwritten. Would you like to overwrite it now?",
+          "it": "既にセーブデータが存在します。\r\n上書きするとこのセーブデータは消滅します。\r\nこのセーブデータに上書きしますか？\\|Esiste già un salvataggio. Sovrascriverlo cancellerà i dati precedenti. Continuare?"
+        },
+        {
+          "off": 178893,
+          "end": 179065,
+          "len_chars": 84,
+          "text": "プレイデータの保存に失敗しました。\r\n空き容量が不足しています。\\|Failed to save play data. Insufficient disk space.",
+          "it": "プレイデータの保存に失敗しました。\r\n空き容量が不足しています。\\|Salvataggio non riuscito: spazio insufficiente."
+        },
+        {
+          "off": 179104,
+          "end": 179244,
+          "len_chars": 68,
+          "text": "プレイデータの保存に失敗しました。\r\nもう一度保存しますか？\\|Failed to save play data. Try again?",
+          "it": "プレイデータの保存に失敗しました。\r\nもう一度保存しますか？\\|Salvataggio non riuscito. Riprova?"
+        },
+        {
+          "off": 179600,
+          "end": 179824,
+          "len_chars": 110,
+          "text": "このデータを読み込みますか？　現在プレイ中のデータは失われます。\\|Load this data? Any unsaved data from your current playthrough will be lost.",
+          "it": "このデータを読み込みますか？　現在プレイ中のデータは失われます。\\|Caricare questo salvataggio? I progressi non salvati andranno persi."
+        },
+        {
+          "off": 179917,
+          "end": 179997,
+          "len_chars": 38,
+          "text": "プレイデータをロードしています。\\|Loading play data...",
+          "it": "プレイデータをロードしています。\\|Caricamento dati..."
+        },
+        {
+          "off": 180255,
+          "end": 180335,
+          "len_chars": 38,
+          "text": "プレイデータをロードしています。\\|Loading play data...",
+          "it": "プレイデータをロードしています。\\|Caricamento dati..."
+        },
+        {
+          "off": 180420,
+          "end": 180622,
+          "len_chars": 99,
+          "text": "選択されたデバイスのプレイデータが破損しています。もう一度読み込みますか？\\|The play data on the selected device is corrupt. Load again?",
+          "it": "選択されたデバイスのプレイデータが破損しています。もう一度読み込みますか？\\|Dati di gioco danneggiati. Riprovare a caricarli?"
+        },
+        {
+          "off": 180678,
+          "end": 180856,
+          "len_chars": 87,
+          "text": "このプレイデータは別のユーザーのものです。ロードできません。\\|This play data belongs to another user. Unable to load.",
+          "it": "このプレイデータは別のユーザーのものです。ロードできません。\\|Dati di un altro utente. Impossibile caricare."
+        },
+        {
+          "off": 181060,
+          "end": 181274,
+          "len_chars": 105,
+          "text": "選択されたデバイスのプレイデータの読み込みに失敗しました。もう一度読み込みますか？\\|Failed to load play data from the selected device. Load again?",
+          "it": "選択されたデバイスのプレイデータの読み込みに失敗しました。もう一度読み込みますか？\\|Caricamento non riuscito. Riprovare?"
+        }
+      ]
+    },
+    {
+      "wrap_idx": 80,
+      "wrap_off": 6345645,
+      "enc_off": 6345655,
+      "enc_len": 3991,
+      "low3": 4,
+      "plain_size": 3749,
+      "strings": [
+        {
+          "off": 425,
+          "end": 515,
+          "len_chars": 43,
+          "text": "システムデータをチェックしています。\\|Checking system data...",
+          "it": "システムデータをチェックしています。\\|Verifica dati..."
+        },
+        {
+          "off": 742,
+          "end": 1066,
+          "len_chars": 160,
+          "text": "このシステムデータは別のユーザーのものです。\r\nゲームを終了して、マブラヴのセーブデータを削除してください。\\|The current system data belongs to another user. Please close the game and delete the Muv-Luv save data.",
+          "it": "このシステムデータは別のユーザーのものです。\r\nゲームを終了して、マブラヴのセーブデータを削除してください。\\|I dati di sistema appartengono a un altro utente. Chiudi il gioco ed elimina i salvataggi di Muv-Luv."
+        },
+        {
+          "off": 1089,
+          "end": 1265,
+          "len_chars": 86,
+          "text": "このままゲームを開始すると、トロフィーを取得できません。\\|No trophies will be awarded if you begin the game now.\r\n",
+          "it": "このままゲームを開始すると、トロフィーを取得できません。\\|Avviando ora, non otterrai trofei.\r\n"
+        },
+        {
+          "off": 1317,
+          "end": 1683,
+          "len_chars": 181,
+          "text": "このシステムデータは別のユーザーのものです。\r\nゲームを終了して、マブラヴ オルタネイティヴのセーブデータを削除してください。\\|The current system data belongs to another user. Please close the game and delete the Muv-Luv Alternative save data.",
+          "it": "このシステムデータは別のユーザーのものです。\r\nゲームを終了して、マブラヴ オルタネイティヴのセーブデータを削除してください。\\|I dati di sistema appartengono a un altro utente. Chiudi il gioco ed elimina i salvataggi di Muv-Luv Alternative."
+        },
+        {
+          "off": 1706,
+          "end": 1878,
+          "len_chars": 84,
+          "text": "このままゲームを開始すると、トロフィーを取得できません。\\|No trophies will be awarded if you begin the game now.",
+          "it": "このままゲームを開始すると、トロフィーを取得できません。\\|Avviando ora, non otterrai trofei."
+        },
+        {
+          "off": 2030,
+          "end": 2212,
+          "len_chars": 89,
+          "text": "システムデータが存在しないため、\r\n初期状態でゲームを開始します。\\|No system data found. New system data will be created.",
+          "it": "システムデータが存在しないため、\r\n初期状態でゲームを開始します。\\|Dati di sistema assenti. Verranno creati."
+        },
+        {
+          "off": 2326,
+          "end": 2506,
+          "len_chars": 88,
+          "text": "システムデータが破損しています。\r\nもう一度読み込みますか？\\|System data is damaged and could not be read. Try again?",
+          "it": "システムデータが破損しています。\r\nもう一度読み込みますか？\\|Dati di sistema danneggiati e illeggibili. Riprovare?"
+        },
+        {
+          "off": 2612,
+          "end": 2702,
+          "len_chars": 43,
+          "text": "初期状態でゲームを開始します\\|Initializing system data...",
+          "it": "初期状態でゲームを開始します\\|Preparazione dati..."
+        },
+        {
+          "off": 2816,
+          "end": 2960,
+          "len_chars": 70,
+          "text": "システムデータが破損しています。\r\nもう一度読み込みますか？\\|Failed to load system data. Try again?",
+          "it": "システムデータが破損しています。\r\nもう一度読み込みますか？\\|Caricamento fallito. Riprova?"
+        },
+        {
+          "off": 3053,
+          "end": 3143,
+          "len_chars": 43,
+          "text": "初期状態でゲームを開始します\\|Initializing system data...",
+          "it": "初期状態でゲームを開始します\\|Preparazione dati..."
+        },
+        {
+          "off": 3228,
+          "end": 3378,
+          "len_chars": 73,
+          "text": "システムデータのロードに失敗しました。\r\nもう一度読み込みますか？\\|Failed to load system data. Try again?",
+          "it": "システムデータのロードに失敗しました。\r\nもう一度読み込みますか？\\|Caricamento fallito. Riprova?"
+        },
+        {
+          "off": 3471,
+          "end": 3561,
+          "len_chars": 43,
+          "text": "初期状態でゲームを開始します\\|Initializing system data...",
+          "it": "初期状態でゲームを開始します\\|Preparazione dati..."
+        }
+      ]
+    },
+    {
+      "wrap_idx": 83,
+      "wrap_off": 6350185,
+      "enc_off": 6350195,
+      "enc_len": 6947,
+      "low3": 4,
+      "plain_size": 6531,
+      "strings": [
+        {
+          "off": 2815,
+          "end": 2861,
+          "len_chars": 21,
+          "text": "ゲーム内の画像の言語を選んでください。\\|",
+          "it": "Lingua immagini"
+        },
+        {
+          "off": 3118,
+          "end": 3372,
+          "len_chars": 125,
+          "text": "ゲーム内の画像の言語は、テキストの言語設定とは独立して設定されます。\\|You can set the language of in-game images independently of your preferred text language.",
+          "it": "ゲーム内の画像の言語は、テキストの言語設定とは独立して設定されます。\\|Puoi scegliere la lingua delle immagini separatamente da quella dei testi."
+        }
+      ]
+    },
+    {
+      "wrap_idx": 84,
+      "wrap_off": 6357145,
+      "enc_off": 6357155,
+      "enc_len": 19137,
+      "low3": 4,
+      "plain_size": 18005,
+      "strings": [
+        {
+          "off": 159,
+          "end": 217,
+          "len_chars": 27,
+          "text": "エクストラ プロローグ\\|Extra Prologue",
+          "it": "エクストラ プロローグ\\|Prologo Extra"
+        }
+      ]
+    },
+    {
+      "wrap_idx": 102,
+      "wrap_off": 6647245,
+      "enc_off": 6647255,
+      "enc_len": 8589,
+      "low3": 4,
+      "plain_size": 8077,
+      "strings": [
+        {
+          "off": 3908,
+          "end": 3922,
+          "len_chars": 5,
+          "text": "/ 146"
+        },
+        {
+          "off": 4031,
+          "end": 4045,
+          "len_chars": 5,
+          "text": "/ 146"
+        }
+      ]
+    }
+  ]
+}
